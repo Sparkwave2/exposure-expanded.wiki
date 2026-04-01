@@ -19,3 +19,5 @@ They randomly generate in various structures:
 | Underwater Ruin (small)     | Blur Filter            |
 | Village Temple              | Deconverge Filter      |
 | Woodland Mansion            | Desaturate Filter      |
+
+The Bumpy filter is only naturally generated in the 1.21.1 version of the mod. In the 1.20.1 version, it's craftable instead. Use a recipe viewer like JEI to find the recipe.
